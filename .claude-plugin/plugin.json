@@ -12,5 +12,6 @@
     "coffee-chat",
     "job-search",
     "mba"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png"
 }

@@ -1,3 +1,5 @@
+<p align="center"><img src=".claude-plugin/icon.png" width="160" alt="Coffee Chat Brew Agent icon"></p>
+
 # ☕ Coffee Chat Brew Agent
 
 **Turn a LinkedIn link into a sent, personalized coffee chat invite, logged in your tracker. You approve every message.**
