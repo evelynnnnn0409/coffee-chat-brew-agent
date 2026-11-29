@@ -1,0 +1,14 @@
+{
+  "name": "coffee-chat-brew-agent",
+  "owner": {
+    "name": "evelynnnnn0409"
+  },
+  "description": "Coffee Chat Brew Agent: personalized LinkedIn coffee chat outreach with human approval and Google Sheets tracking.",
+  "plugins": [
+    {
+      "name": "coffee-chat-brew-agent",
+      "source": "./",
+      "description": "Turn a LinkedIn profile link into a personalized coffee chat invite of 300 characters or fewer. It researches the profile, drafts the note, sends it only after your OK, and logs it in your own Google Sheet tracker."
+    }
+  ]
+}

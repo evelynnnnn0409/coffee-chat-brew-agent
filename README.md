@@ -24,9 +24,15 @@ Built for MBA students and job seekers who do a lot of coffee chat outreach.
 
 ## Install
 
-**As a plugin:** add this repo as a plugin marketplace, or upload the folder, then enable `coffee-chat-brew-agent`.
+**Claude Code (terminal):**
+```
+/plugin marketplace add evelynnnnn0409/coffee-chat-brew-agent
+/plugin install coffee-chat-brew-agent@coffee-chat-brew-agent
+```
 
-**As a standalone skill:** copy `skills/coffee-chat-brew-agent/` into your skills folder (for example `~/.claude/skills/coffee-chat-brew-agent/`), or zip that folder and upload it under Settings → Capabilities → Skills.
+**Claude app (desktop / web):** download this repo as a ZIP (green **Code** button → *Download ZIP*), unzip it, then zip just the `skills/coffee-chat-brew-agent/` folder and upload it under Settings → Capabilities → Skills.
+
+**Manual:** copy `skills/coffee-chat-brew-agent/` into your skills folder (for example `~/.claude/skills/coffee-chat-brew-agent/`).
 
 ---
 
