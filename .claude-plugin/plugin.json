@@ -1,0 +1,16 @@
+{
+  "name": "coffee-chat-brew-agent",
+  "version": "1.0.0",
+  "description": "Turn a LinkedIn profile link into a personalized coffee chat invite of 300 characters or fewer. It researches the profile, drafts the note, sends it only after your OK, and logs it in your own Google Sheet tracker.",
+  "author": {
+    "name": "evelynnnnn0409"
+  },
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "networking",
+    "coffee-chat",
+    "job-search",
+    "mba"
+  ]
+}

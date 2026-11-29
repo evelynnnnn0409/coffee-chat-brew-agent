@@ -1,0 +1,2 @@
+Chat ID,Name,Company,LinkedIn / Email,Title,Team / Function,Connection,How Found,Outreach Channel,Status,Date Reached Out,Follow-up Due,Chat Date,Thank-you Sent,Referral,Next Step,Key Takeaways / Notes
+"=IF(B2="""","""",""CC-""&TEXT(ROW()-1,""000""))",,,,,,,,,,,"=IF(OR(K2="""",M2<>"""",J2=""Declined"",J2=""No Response"",J2=""Completed"",J2=""Thank-you Sent""),"""",K2+7)",,,,,
